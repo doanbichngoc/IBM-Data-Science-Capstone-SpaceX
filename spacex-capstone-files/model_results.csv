@@ -1,0 +1,5 @@
+Model,CV_best_score,Test_accuracy,Best_parameters
+Logistic Regression,0.8464,0.8333,C=0.01; L2; lbfgs
+SVM,0.8482,0.8333,C=1; gamma=0.03162; sigmoid
+Decision Tree,0.8768,0.8333,gini; depth=8; min_leaf=2; min_split=10; max_features=auto
+KNN,0.8482,0.8333,n_neighbors=10; p=1; algorithm=auto
